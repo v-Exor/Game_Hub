@@ -1,0 +1,111 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+  color: white;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+header {
+  padding: 20px;
+  background: #111;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.6);
+}
+
+h1 {
+  margin: 0;
+}
+
+.game-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px;
+  padding: 30px;
+}
+
+.game-card {
+  background: #1e3c72;
+  padding: 40px 20px;
+  border-radius: 12px;
+  color: white;
+  font-size: 18px;
+  text-decoration: none;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+  transition: 0.3s;
+}
+
+.game-card:hover {
+  background: #2a5298;
+  transform: scale(1.05);
+}
+
+/* Global button style for all games */
+.game-btn {
+  margin: 10px;
+  padding: 12px 24px;
+  font-size: 16px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0px 4px 6px rgba(0,0,0,0.2);
+}
+
+.game-btn:hover {
+  background: linear-gradient(135deg, #2a5298, #1e3c72);
+  transform: translateY(-2px);
+  box-shadow: 0px 6px 10px rgba(0,0,0,0.3);
+}
+
+/* Make hub responsive and centered */
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 100vh;
+  text-align: center;
+}
+
+main {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.game-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 20px;
+  padding: 20px;
+  max-width: 800px; /* keeps it centered */
+  width: 100%;
+}
+
+.game-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 30px 20px;
+  font-size: 18px;
+}
+
+/* Responsive for small screens (phones) */
+@media (max-width: 600px) {
+  .game-grid {
+    grid-template-columns: 1fr 1fr; /* 2 per row on small screens */
+    gap: 15px;
+  }
+  .game-card {
+    padding: 20px 10px;
+    font-size: 16px;
+  }
+  canvas {
+    width: 95vw;  /* canvas adjusts to phone screen */
+    height: 95vw; /* keep it square */
+  }
+}
